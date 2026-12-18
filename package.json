@@ -1,0 +1,9 @@
+{
+  "name": "free-school-forms-kit",
+  "version": "1.0.0",
+  "description": "Free printable school forms kit for parents/guardians: permission slips, lunch applications, enrollment checklists, IEPs/504s, and teacher communication templates",
+  "main": "index.html",
+  "scripts": {
+    "test": "node tests/link-check.js && node tests/content-word-count.js"
+  }
+}
